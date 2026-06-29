@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 84" role="img" aria-labelledby="title">
+  <title id="title">AUREN Labs logo</title>
+  <rect x="8" y="10" width="64" height="64" rx="12" fill="#071933"/>
+  <path d="M26 58 39 24h7l13 34h-8l-2.8-8H36.5l-2.8 8H26Zm12.7-14h7.4l-3.7-10.8L38.7 44Z" fill="#fff"/>
+  <path d="M24 64h32" stroke="#1f6fff" stroke-width="4" stroke-linecap="round"/>
+  <text x="92" y="42" fill="#071933" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800">AUREN Labs</text>
+  <text x="92" y="62" fill="#60708a" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AUREN OS</text>
+</svg>

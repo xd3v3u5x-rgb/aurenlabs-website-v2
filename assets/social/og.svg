@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6f9ff"/>
+  <circle cx="980" cy="90" r="210" fill="#eaf2ff"/>
+  <rect x="86" y="78" width="1028" height="474" rx="28" fill="#ffffff" stroke="#d9e3f2"/>
+  <rect x="132" y="122" width="70" height="70" rx="14" fill="#071933"/>
+  <text x="155" y="171" fill="#ffffff" font-family="Arial, sans-serif" font-size="44" font-weight="800">A</text>
+  <text x="132" y="270" fill="#071933" font-family="Arial, sans-serif" font-size="86" font-weight="800">AUREN OS</text>
+  <text x="132" y="348" fill="#10284d" font-family="Arial, sans-serif" font-size="48" font-weight="700">The Enterprise AI Operating Layer</text>
+  <text x="132" y="424" fill="#60708a" font-family="Arial, sans-serif" font-size="30">Knowledge · Workflows · Meetings · Agents · AIoT</text>
+  <rect x="812" y="162" width="218" height="218" rx="28" fill="#071933"/>
+  <text x="858" y="286" fill="#ffffff" font-family="Arial, sans-serif" font-size="58" font-weight="800">OS</text>
+  <circle cx="812" cy="162" r="12" fill="#c49a36"/>
+  <circle cx="1030" cy="380" r="12" fill="#1f6fff"/>
+</svg>
